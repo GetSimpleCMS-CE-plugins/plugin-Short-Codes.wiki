@@ -16,7 +16,7 @@ Would output as:
 
 ***
 ### Would you like to hide this plugin from the Page sidebar menu?
-In Website Settings > White Label Options > Custom Header CSS/Scripts:
+Add the following in _Website Settings > White Label Options > Custom Header CSS/Scripts_:
 ```
 <style>
 	#sb_ShortCodes{display:none;}
