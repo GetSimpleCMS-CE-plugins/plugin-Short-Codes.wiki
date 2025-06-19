@@ -1,6 +1,6 @@
 # Welcome to the Short-Codes wiki!
 
-Allows `theme_functions` to be used in Page main content area.
+Allows `theme_functions`, simple Components and file includes to be used in Page main content area.
 
 ![image](https://github.com/user-attachments/assets/9522573d-9598-4052-9543-acd8dcac2e60)
 
